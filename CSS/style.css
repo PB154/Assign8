@@ -1,2 +1,21 @@
 /*Assign 8 Pierce brown 0888554*/
 /* Index.html Style Sheet*/
+
+
+main {
+    width: 33%;
+    background-color: rgb(255, 0, 102);
+    float: left;
+}
+
+article {
+    width: 33%;
+    background-color: blue;
+    float:left;
+}
+
+aside {
+    background-color: rgb(153, 255, 0);
+    width: 33%;
+    float:left; 
+}
